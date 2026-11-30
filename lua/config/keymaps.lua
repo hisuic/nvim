@@ -5,9 +5,12 @@
 --  \___|_  /|__/____  >____/|__/____  >   \_/ |__|__|_|  /__|    \___  > --
 --        \/         \/              \/                 \/            \/  --
 
+vim.g.mapleader = " "
+vim.g.maplocalleader = "\\"
+
 -- keymaps
 vim.keymap.set("i", "jj", "<ESC>", { silent = true })
-vim.keymap.set("n", "<Space><Space>", "<cmd>wq<CR>", { silent = true })
+vim.keymap.set("n", "<leader><Space>", "<cmd>wq<CR>", { silent = true })
 vim.keymap.set("n", "<leader>Q", "<cmd>confirm qall<CR>", { desc = "Quit All" })
 vim.keymap.set("n", "<Esc>", function()
   vim.cmd.nohlsearch()
