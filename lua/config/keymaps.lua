@@ -22,6 +22,14 @@ end, { desc = "Clear search highlight and dismiss notifications" })
 
 vim.keymap.set("n", "<leader>ll", "<cmd>Lazy<cr>", { desc = "Open Lazy" })
 
+-- Copy whole buffer to clipboard
+local function copy_all()
+  vim.cmd("silent %yank +")
+  vim.notify(("Copied %d lines"):format(vim.api.nvim_buf_line_count(0)))
+end
+vim.api.nvim_create_user_command("CopyAll", copy_all, { desc = "Copy whole buffer to clipboard" })
+vim.keymap.set("n", "<leader>ya", copy_all, { desc = "Copy whole buffer" })
+
 -- Buffer switch
 vim.keymap.set("n", "<Tab>", ":bnext<CR>", { desc = "Next buffer" })
 vim.keymap.set("n", "<S-Tab>", ":bprev<CR>", { desc = "Previous buffer" })
