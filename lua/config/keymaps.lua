@@ -62,7 +62,7 @@ vim.keymap.set("n", "<leader>e", "<cmd>Oil<CR>", { desc = "Open oil.nvim" })
 -- Nvim tree
 vim.keymap.set("n", "<leader>E", "<cmd>NvimTreeToggle<CR>", { desc = "Toggle File Tree" })
 
--- markview.nvim
+-- render-markdown.nvim
 vim.keymap.set("n", "<leader>mt", "<cmd>RenderMarkdown toggle<CR>", { desc = "Toggle Markdown Preview" })
 
 -- Telescope Nvim
