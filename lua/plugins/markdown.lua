@@ -23,6 +23,8 @@ return {
         heading = {
           enabled = true,
           sign = true,
+          width = "block",
+          right_pad = 1,
         },
 
         bullet = {
